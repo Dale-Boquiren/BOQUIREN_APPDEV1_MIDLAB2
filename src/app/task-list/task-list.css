@@ -1,0 +1,17 @@
+.task-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .task-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+  }
+  
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
